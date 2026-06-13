@@ -1,0 +1,16 @@
+name: hamfl
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - pyyaml
+  - pytorch
+  - torchvision
+  - pip:
+      - flwr>=1.8
+      - pytest>=8.0

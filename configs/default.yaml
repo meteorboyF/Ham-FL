@@ -1,0 +1,30 @@
+project: HAM-FL
+seed: 42
+server:
+  address: 0.0.0.0
+  port: 8080
+dataset:
+  name: fed_isic2019
+  data_root: data/fed_isic2019
+model:
+  name: efficientnet_b0
+  num_classes: 8
+scheduler:
+  alpha: 0.30
+  beta: 0.20
+  gamma: 0.20
+  delta: 0.30
+  fairness_weight: 0.0
+  staleness_lambda: 0.10
+  ema_decay: 0.80
+logging:
+  output_dir: results/smoke
+clients:
+  - id: client_t1
+    static_capability_score: 1.00
+  - id: client_t2
+    static_capability_score: 0.65
+  - id: client_t3
+    static_capability_score: 0.45
+  - id: client_t4
+    static_capability_score: 0.35

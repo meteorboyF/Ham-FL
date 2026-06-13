@@ -1,0 +1,14 @@
+\section{Proposed Method}
+\subsection{Hardware-Aware Local Policy}
+HAM-FL computes a local balancing score from static device capability, memory headroom, thermal headroom, EMA completion-time score, and optional fairness score:
+\begin{equation}
+LBS_i = \alpha S_i + \beta M_i + \gamma T_i + \delta E_i + \phi F_i.
+\end{equation}
+The score maps to local batch size, local epochs, and image resolution. [PLACEHOLDER: Insert final policy details after pilot validation.]
+
+\subsection{Staleness-Aware Aggregation}
+Asynchronous updates use exponential staleness discounting:
+\begin{equation}
+w_{\mathrm{eff}} = p_i \exp(-\lambda s_i),
+\end{equation}
+where $p_i$ is the client data fraction and $s_i$ is staleness. [PLACEHOLDER: Insert measured lambda sweep results.]
